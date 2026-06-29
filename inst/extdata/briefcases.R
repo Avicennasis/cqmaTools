@@ -50,7 +50,7 @@ bc_list <- lapply(bc_list, function(x){
 
   # Criteria for filtering invalid observations:
   # - flight plan has more than 12 observations
-  # - flight plan heigh is divisible by 100
+  # - flight plan height is divisible by 100
   # - flight plan is not 0
   if (length(x[, 10]) > 12) {
     if (all(x[18:20, 2] %% 100 == 0)) {

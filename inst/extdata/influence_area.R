@@ -53,7 +53,7 @@ compInfArea <- function(siteyear, filepath){
   # filter files by site and year
   files <- list.files(filepath, pattern = paste0(siteyear[1], "_", siteyear[2]), full.names = TRUE)
   
-  # read hyspit files into a dataframe  
+  # read hysplit files into a dataframe  
   hs.df <- cqmaTools::files2df(file.vec = files, header = FALSE, skip = 7, cnames = HYSPLIT.COLNAMES)
   hs.df <- do.call(rbind, hs.df)
   
